@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMK Yadika 4</title>
+
+  <!-- Materialize CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    /* Global */
+    body, html {
+      font-family: 'Roboto', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Navbar */
+    nav {
+      transition: background-color 0.3s;
+    }
+    nav.scrolled {
+      background-color: #1565c0 !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOOkD-_oUL59mMipLTkF9T2g8n5Vbds2Sn8A&s') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      color: white;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.6);
+    }
+    .hero-content {
+      position: relative;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+    }
+    .section-light {
+      background-color: #f5f5f5;
+    }
+    .section-dark {
+      background-color: #1565c0;
+      color: white;
+    }
+
+    /* Cards */
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    /* Artikel cards overlay */
+    .card-image img {
+      transition: transform 0.4s;
+    }
+    .card:hover .card-image img {
+      transform: scale(1.1);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #263238;
+      color: white;
+      padding: 40px 0;
+    }
+    .social-icons i {
+      margin: 0 10px;
+      cursor: pointer;
+      transition: transform 0.3s, color 0.3s;
+    }
+    .social-icons i:hover {
+      transform: scale(1.2);
+      color: #42a5f5;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      0% {opacity: 0; transform: translateY(-20px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Responsive Hero Text */
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="transparent">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">SMK Yadika 4</a>
+      <a href="#" data-target="mobile-demo" class="sidenav-trigger">
+        <i class="material-icons">menu</i>
+      </a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#kata-sambutan">Kata Sambutan</a></li>
+        <li><a href="#informasi">Informasi</a></li>
+        <li><a href="#pengumuman">Pengumuman</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile Navbar -->
+  <ul class="sidenav" id="mobile-demo">
+    <li><a href="#kata-sambutan">Kata Sambutan</a></li>
+    <li><a href="#informasi">Informasi</a></li>
+    <li><a href="#pengumuman">Pengumuman</a></li>
+    <li><a href="#artikel">Artikel</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Selamat Datang di SMK Yadika 4</h1>
+      <a href="#informasi" class="btn-large blue darken-3 waves-effect waves-light">
+        Lihat Informasi
+      </a>
+    </div>
+  </div>
+
+  <!-- Kata Sambutan -->
+  <section class="section-light" id="kata-sambutan">
+    <div class="container center-align">
+      <h4>Kata Sambutan</h4>
+      <p>
+        Selamat datang di website resmi SMK Yadika 4. Kami berkomitmen memberikan pendidikan berkualitas 
+        dan membekali siswa dengan keterampilan siap kerja untuk menghadapi tantangan masa depan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Informasi -->
+  <section class="section-dark" id="informasi">
+    <div class="container">
+      <h4 class="center-align">Informasi Terbaru</h4>
+      <div class="row">
+        <div class="col s12 m4">
+          <div class="card blue lighten-2 hoverable">
+            <div class="card-content white-text">
+              <span class="card-title">Pendaftaran Baru</span>
+              <p>Pendaftaran siswa baru dimulai 1 Februari 2026. Pastikan semua dokumen lengkap.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card blue lighten-2 hoverable">
+            <div class="card-content white-text">
+              <span class="card-title">Ujian Semester</span>
+              <p>Jadwal ujian semester genap sudah diumumkan di halaman resmi sekolah.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card blue lighten-2 hoverable">
+            <div class="card-content white-text">
+              <span class="card-title">Workshop IT</span>
+              <p>Ikuti workshop keterampilan teknologi informasi untuk meningkatkan kompetensi siswa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pengumuman -->
+  <section class="section-light" id="pengumuman">
+    <div class="container">
+      <h4 class="center-align">Pengumuman</h4>
+      <div class="row">
+        <div class="col s12 m6">
+          <div class="card hoverable">
+            <div class="card-content">
+              <span class="card-title">Kelulusan Siswa</span>
+              <p>Hasil kelulusan dapat diakses melalui website resmi dan papan pengumuman sekolah mulai 20 Januari 2026.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <div class="card hoverable">
+            <div class="card-content">
+              <span class="card-title">Kegiatan Ekstrakurikuler</span>
+              <p>Daftar kegiatan ekstrakurikuler terbaru untuk semester ini tersedia di halaman informasi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artikel -->
+  <section class="section-dark" id="artikel">
+    <div class="container">
+      <h4 class="center-align">Artikel Terbaru</h4>
+      <div class="row">
+        <!-- Artikel 1 -->
+        <div class="col s12 m4">
+          <div class="card hoverable">
+            <div class="card-image">
+              <img src="https://smkyadika4.id/" alt="Tips Belajar Efektif">
+              <span class="card-title">Tips Belajar Efektif</span>
+            </div>
+            <div class="card-content">
+              <p>Pelajari cara meningkatkan produktivitas belajar dengan metode terbaru yang efektif untuk siswa SMK.</p>
+            </div>
+            <div class="card-action">
+              <a href="#">Baca Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+        <!-- Artikel 2 -->
+        <div class="col s12 m4">
+          <div class="card hoverable">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1581090700227-6bff2d7f12f6?fit=crop&w=400&q=80" alt="Teknologi Masa Depan">
+              <span class="card-title">Teknologi Masa Depan</span>
+            </div>
+            <div class="card-content">
+              <p>Mengenal tren teknologi terbaru yang dapat membantu siswa dalam persiapan karir di dunia industri.</p>
+            </div>
+            <div class="card-action">
+              <a href="#">Baca Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+        <!-- Artikel 3 -->
+        <div class="col s12 m4">
+          <div class="card hoverable">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1581092580497-5f2c5f1d2e0d?fit=crop&w=400&q=80" alt="Tips Wawancara Kerja">
+              <span class="card-title">Tips Wawancara Kerja</span>
+            </div>
+            <div class="card-content">
+              <p>Persiapkan diri menghadapi wawancara kerja dengan tips dari para profesional industri.</p>
+            </div>
+            <div class="card-action">
+              <a href="#">Baca Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="section-light" id="kontak">
+    <div class="container">
+      <h4 class="center-align">Kontak Kami</h4>
+      <div class="row">
+        <div class="col s12 m6">
+          <p><strong>Alamat:</strong> Jl. Pendidikan No. 45, Kota Contoh</p>
+          <p><strong>Email:</strong> info@smkyadika4.sch.id</p>
+          <p><strong>Telepon:</strong> (021) 12345678</p>
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.123456!2d106.827!3d-6.175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f!2sSMK+Yadika+4!5e0!3m2!1sid!2sid!4v1671234567890" 
+              width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+        <div class="col s12 m6">
+          <form>
+            <div class="input-field">
+              <input id="name" type="text" required>
+              <label for="name">Nama</label>
+            </div>
+            <div class="input-field">
+              <input id="email" type="email" required>
+              <label for="email">Email</label>
+            </div>
+            <div class="input-field">
+              <textarea id="message" class="materialize-textarea" required></textarea>
+              <label for="message">Pesan</label>
+            </div>
+            <button class="btn blue darken-3 waves-effect waves-light" type="submit">Kirim</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container center-align">
+      <p>&copy; 2026 SMK Yadika 4. All Rights Reserved.</p>
+      <div class="social-icons">
+        <i class="material-icons">facebook</i>
+        <i class="material-icons">instagram</i>
+        <i class="material-icons">email</i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Materialize JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Sidenav
+      var elems = document.querySelectorAll('.sidenav');
+      M.Sidenav.init(elems);
+
+      // Parallax (tidak digunakan di desain baru, tapi bisa diaktifkan)
+      var parallaxElems = document.querySelectorAll('.parallax');
+      M.Parallax.init(parallaxElems);
+
+      // Navbar scroll effect
+      window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 50) nav.classList.add('scrolled');
+        else nav.classList.remove('scrolled');
+      });
+    });
+  </script>
+
+</body>
+</html>
